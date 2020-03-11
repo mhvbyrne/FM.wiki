@@ -1,6 +1,6 @@
 1. Use Stackbit to generate the site and CMS to be easily generated using a theme, which can be later customized to meet the site's specific needs. https://www.stackbit.com/blog/open-authoring-netlifycms/
 1. Using netlify/hackmd/stackedit write book in markdown sync'd with github - https://www.netlifycms.org/docs/start-with-a-template/ - https://www.netlifycms.org/docs/open-authoring/
-1. Use templates so that people don't mess it up - e.g. to control YAML metadata
+1. Use templates in netlify so that people don't mess it up - e.g. to control YAML metadata
 1. Use bookdown to turn rmarkdown files into a book that can be converted later into LaTeX pdf
 1. Write book to GitHub
 1. Host book on static site through netlify - https://cerebralmastication.com/2019/05/11/publishing-bookdown-to-netlify-automagically/
