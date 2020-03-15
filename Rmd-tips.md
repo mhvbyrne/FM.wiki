@@ -15,8 +15,10 @@ Use bibtex for references - they are handled by LaTeX.
 Leave a line between adjacent but different entries. To avoid confusing the Markdown renderer.
 
 ## R code chunks
+````
 ```{r}
 
 ```
+````
 
 Child documents - can link to external file
