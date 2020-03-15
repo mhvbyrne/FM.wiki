@@ -142,3 +142,44 @@ See Table \@ref(tab:mtcars)
 knitr::kable(mtcars[1:5, 1:5], caption = "A caption")
 ```
 ````
+
+## Bookdown output
+
+Can output as HTML, gitbook is the most common and is responsive
+
+Can output as LaTeX, EPUBs, HTML
+
+# Interactive tutorials
+
+Can use learn package to turn Rmd into an interactive tutorial.
+
+Including quiz questions, videos, shiny components.
+
+They automatically preserve work done within them.
+
+https://rstudio.github.io/learnr/
+
+## Quiz questions
+
+https://bookdown.org/yihui/rmarkdown/learnr-quiz.html
+
+![](https://bookdown.org/yihui/rmarkdown/images/learnr-question.png)
+
+Can also do tutorials where students reveal subsections at their own pace.
+
+https://bookdown.org/yihui/rmarkdown/learnr-nav.html
+
+**I don't know if this will work perfectly, may be easier to look for an html widget that uses javascript.**
+
+You can also create your own widgets.
+
+# Templates
+
+https://bookdown.org/yihui/rmarkdown/document-templates.html
+
+## Custom templates
+
+You can use custom Pandoc templates to add extra things like editors etc under YAML.
+
+https://bookdown.org/yihui/rmarkdown/template-pandoc.html
+
