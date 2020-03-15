@@ -14,3 +14,5 @@
 
 ## Converting blogdown to bookdown
 Not easy, use symlinks - https://community.rstudio.com/t/converting-blogdown-site-to-bookdown-pdf/2767
+
+Generate symlinks - https://community.rstudio.com/t/whats-your-blogdown-workflow-to-include-work-from-other-projects/1445
