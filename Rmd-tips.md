@@ -45,7 +45,7 @@ Can use shiny for user entered data to interact with R code you have written. No
 # Documents
 You should use H1 headers in the document - otherwise your H2 headers will be numbered with 0.1, 0.2
 
-Use tabbed sections if you don't want separate sections to appear on different webpages.
+Use tabbed sections if you don't want subheadings to appear on separate standalone sections online.
 
 ```
 ## Quarterly Results {.tabset}
@@ -58,3 +58,13 @@ Use tabbed sections if you don't want separate sections to appear on different w
 
 (tab content) 
 ```
+
+![](https://bookdown.org/yihui/rmarkdown/images/tabset.png)
+
+For images you can also use fig_retina - which specifies the scaling for retina displays.
+
+Can print datafrmaes using `df_print`. There are some different settings the you can use - can use pagination to prevent huge tables from forming, but to split them into tables that have separate pages in a table format.
+
+![](https://bookdown.org/yihui/rmarkdown/images/paged.png)
+
+
