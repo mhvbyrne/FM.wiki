@@ -3,6 +3,7 @@
 https://bookdown.org/yihui/rmarkdown/
 
 Cheat sheets - https://www.rstudio.com/resources/cheatsheets/
+Rmd cheat sheet - https://rstudio.com/wp-content/uploads/2016/03/rmarkdown-cheatsheet-2.0.pdf
 
 In Rmd when you render a document, it does this as a new session - so none of the temporary objects will be present. You will need to load them in.
 
@@ -107,7 +108,7 @@ It does have some limitations, and makes use of a lot of margin notes. You can t
 Primarily in Hugo
 
 # Bookdown
-index.Rmd is the only one to contain YAML - might be an issue.
+index.Rmd is the only one to contain YAML - **might be an issue (unable to add chapter authors https://github.com/rstudio/bookdown/issues/296)**
 
 Chapters are in separate .Rmd files
 
