@@ -16,3 +16,8 @@
 Not easy, use symlinks - https://community.rstudio.com/t/converting-blogdown-site-to-bookdown-pdf/2767
 
 Generate symlinks - https://community.rstudio.com/t/whats-your-blogdown-workflow-to-include-work-from-other-projects/1445
+
+Blogdown
+Remove YAML? - https://github.com/rstudio/rmarkdown/issues/496
+Symlinks from blowdown into bookdown
+Bookdown export to LaTeX
