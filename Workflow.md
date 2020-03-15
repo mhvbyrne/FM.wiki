@@ -11,3 +11,6 @@
 - Custom domain name - https://help.github.com/en/github/working-with-github-pages/about-custom-domains-and-github-pages
 - Serverless solutions + lots of other useful things - https://github.com/anaibol/awesome-serverless#payments
 - https://rmarkdown.rstudio.com/articles_mail_merge.html - mail merge for courses and mailing lists
+
+## Converting blogdown to bookdown
+Not easy, use symlinks - https://community.rstudio.com/t/converting-blogdown-site-to-bookdown-pdf/2767
