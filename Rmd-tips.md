@@ -14,7 +14,7 @@ Use bibtex for references - they are handled by LaTeX.
 
 Leave a line between adjacent but different entries. To avoid confusing the Markdown renderer.
 
-## R code chunks
+# R code chunks
 ````
 ```{r}
 
@@ -31,13 +31,30 @@ Can use kableExtra to design better tables https://cran.r-project.org/package=ka
 
 It is difficult to make a complex table work for both PDF and HTML output. 
 
-## Other coding languages and Rmd
+# Other coding languages and Rmd
 You can use different coding languages such as Python, C++, SQL, ruby with Knitr.
 
-### R package htmlwidgets
+## R package htmlwidgets
 Can use HTML widgets to add interactive elements to online Rmd document.
 
 Can use R package webshot which will take a screen shot of the htmlwidget when converting to pdf and and the PhantomJS package (via webshot::install_phantomjs()).
 
-### Shiny
+## Shiny
 Can use shiny for user entered data to interact with R code you have written. Not normally possible to use active R code online - https://shiny.rstudio.com.
+
+# Documents
+You should use H1 headers in the document - otherwise your H2 headers will be numbered with 0.1, 0.2
+
+Use tabbed sections if you don't want separate sections to appear on different webpages.
+
+```
+## Quarterly Results {.tabset}
+
+### By Product
+
+(tab content)
+
+### By Region
+
+(tab content) 
+```
