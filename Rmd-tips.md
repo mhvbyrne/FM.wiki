@@ -1,6 +1,10 @@
-In Rmd when you render a document, it does this as a new session - so none of the temporary objects will be present. You will need to load them in.
+# R Markdown
+
+https://bookdown.org/yihui/rmarkdown/
 
 Cheat sheets - https://www.rstudio.com/resources/cheatsheets/
+
+In Rmd when you render a document, it does this as a new session - so none of the temporary objects will be present. You will need to load them in.
 
 Install package xaringan, and then run code ```xaringan::inf_mr()``` can be used to view knitted document simultaneously in Rmd - might not work for bookdown though.
 
@@ -88,6 +92,53 @@ output:
 
 Also aims to make LaTeX coding much simpler by using the Tufte commands instead of writing LaTeX.
 
-It does have some limitations, and makes use of a lot of margin notes.
+It does have some limitations, and makes use of a lot of margin notes. You can turn off some. of. the features
 
 ![](https://bookdown.org/yihui/rmarkdown/images/tufte-main.png)
+
+# Blogdown
+
+Primarily in Hugo
+
+# Bookdown
+index.Rmd is the only one to contain YAML - might be an issue.
+
+Chapters are in separate .Rmd files
+
+## In-text references
+
+`(ref:label)`
+
+Label=unique identifier
+
+Can then cross reference with `\@ref(type:label)`
+
+There are different 'types' of cross reference. E.g.
+
+Headers:
+
+```
+# Introduction {#intro}
+
+This is Chapter \@ref(intro)
+```
+
+Figures:
+
+````
+See Figure \@ref(fig:cars-plot)
+
+```{r cars-plot, fig.cap="A plot caption"}
+plot(cars)  # a scatterplot
+```
+`````
+
+Tables:
+
+````
+See Table \@ref(tab:mtcars)
+
+```{r mtcars}
+knitr::kable(mtcars[1:5, 1:5], caption = "A caption")
+```
+````
