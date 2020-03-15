@@ -74,12 +74,6 @@ You can use pandoc arguments in YAML template even if YAML cannot normally accom
 #Tufte package
 Aim of Tufte is to produce PDF and HTML document with similar styles from same R markdown document.
 
-Also aims to make LaTeX coding much simpler by using the Tufte commands instead of writing LaTeX.
-
-It does have some limitations, and makes use of a lot of margin notes.
-
-![](https://bookdown.org/yihui/rmarkdown/images/tufte-main.png)
-
 e.g.
 ```
 ---
@@ -91,3 +85,9 @@ output:
   tufte::tufte_html: default
 ---
 ```
+
+Also aims to make LaTeX coding much simpler by using the Tufte commands instead of writing LaTeX.
+
+It does have some limitations, and makes use of a lot of margin notes.
+
+![](https://bookdown.org/yihui/rmarkdown/images/tufte-main.png)
