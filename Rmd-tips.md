@@ -30,3 +30,14 @@ Child documents - can link to external file
 Can use kableExtra to design better tables https://cran.r-project.org/package=kableExtra 
 
 It is difficult to make a complex table work for both PDF and HTML output. 
+
+## Other coding languages and Rmd
+You can use different coding languages such as Python, C++, SQL, ruby with Knitr.
+
+### R package htmlwidgets
+Can use HTML widgets to add interactive elements to online Rmd document.
+
+Can use R package webshot which will take a screen shot of the htmlwidget when converting to pdf and and the PhantomJS package (via webshot::install_phantomjs()).
+
+### Shiny
+Can use shiny for user entered data to interact with R code you have written. Not normally possible to use active R code online - https://shiny.rstudio.com.
