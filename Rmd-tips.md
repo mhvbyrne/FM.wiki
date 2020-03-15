@@ -29,7 +29,13 @@ Figures from R code will be placed immediately after code.
 
 Can use fig.cap in the chunk options, and if the document output format supports the option fig_caption: true (I presume this is in YAML).
 
+# Knitting separate rmd files together - Child documents
+
+**This will be very important for joining multiple separate stations**
+
 Child documents - can link to external file
+
+https://stackoverflow.com/a/25979000
 
 Can use kableExtra to design better tables https://cran.r-project.org/package=kableExtra 
 
@@ -182,4 +188,3 @@ https://bookdown.org/yihui/rmarkdown/document-templates.html
 You can use custom Pandoc templates to add extra things like editors etc under YAML.
 
 https://bookdown.org/yihui/rmarkdown/template-pandoc.html
-
