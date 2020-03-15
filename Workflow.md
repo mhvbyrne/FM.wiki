@@ -10,5 +10,4 @@
 - Can use netlify for authentication - https://docs.netlify.com/visitor-access/identity/#enable-identity-in-the-ui
 - Custom domain name - https://help.github.com/en/github/working-with-github-pages/about-custom-domains-and-github-pages
 - Serverless solutions + lots of other useful things - https://github.com/anaibol/awesome-serverless#payments
-
-
+- https://rmarkdown.rstudio.com/articles_mail_merge.html - mail merge for courses and mailing lists
