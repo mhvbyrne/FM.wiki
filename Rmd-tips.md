@@ -67,4 +67,27 @@ Can print datafrmaes using `df_print`. There are some different settings the you
 
 ![](https://bookdown.org/yihui/rmarkdown/images/paged.png)
 
+Can also use custom templates and includes - these will override the standard pandoc templates.
 
+You can use pandoc arguments in YAML template even if YAML cannot normally accommodate them.
+
+#Tufte package
+Aim of Tufte is to produce PDF and HTML document with similar styles from same R markdown document.
+
+Also aims to make LaTeX coding much simpler by using the Tufte commands instead of writing LaTeX.
+
+It does have some limitations, and makes use of a lot of margin notes.
+
+![](https://bookdown.org/yihui/rmarkdown/images/tufte-main.png)
+
+e.g.
+```
+---
+title: "An Example Using the Tufte Style"
+author: "John Smith"
+output:
+  tufte::tufte_book: default
+  tufte::tufte_handout: default
+  tufte::tufte_html: default
+---
+```
