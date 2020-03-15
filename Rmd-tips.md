@@ -21,4 +21,12 @@ Leave a line between adjacent but different entries. To avoid confusing the Mark
 ```
 ````
 
+Figures from R code will be placed immediately after code. 
+
+Can use fig.cap in the chunk options, and if the document output format supports the option fig_caption: true (I presume this is in YAML).
+
 Child documents - can link to external file
+
+Can use kableExtra to design better tables https://cran.r-project.org/package=kableExtra 
+
+It is difficult to make a complex table work for both PDF and HTML output. 
